@@ -5,7 +5,7 @@ An international recipe discovery app built with **Kotlin + Jetpack Compose (Mat
 real food photography).
 
 ## Documentation
-Full product & technical documentation (PDF): [docs/World_Recipes_Box_Documentation.pdf](docs/World_Recipes_Box_Documentation.pdf). Regenerate with `python docs/build_docs.py` (needs `reportlab`).
+Two-page app documentation (PDF): [docs/World_Recipes_Box_Documentation.pdf](docs/World_Recipes_Box_Documentation.pdf). Regenerate with `python docs/build_docs.py` (needs `reportlab`).
 
 ## Features (v2.0)
 - **13 countries x 30+ famous dishes each (408 dishes)**: Pakistan, India, Turkey, China, Korea, Uzbekistan, Afghanistan, Italy, France, Japan, Thailand, Spain, Mexico
